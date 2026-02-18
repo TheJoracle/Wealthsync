@@ -1,0 +1,43 @@
+# Don't include these in Docker image
+portfolio.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Git
+.git/
+.gitignore
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Claude Code
+.claude/
+
+# Documentation (not needed in runtime)
+README.md
+DEPLOYMENT.md
+
+# Render config (not needed for Fly)
+render.yaml

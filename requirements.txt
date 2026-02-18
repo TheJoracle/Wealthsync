@@ -1,0 +1,14 @@
+# WealthSync has no external dependencies
+# All modules used are from Python's standard library:
+# - http.server
+# - json
+# - sqlite3
+# - urllib
+# - datetime
+# - threading
+# - os
+# - base64
+# - hashlib
+
+# If you need to specify Python version for deployment:
+# python>=3.8
